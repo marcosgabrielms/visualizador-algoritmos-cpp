@@ -1,0 +1,9 @@
+# Pasta de configuração do VS Code
+.vscode/
+
+# Ignorar executáveis do Windows
+*.exe
+
+# Ignorar arquivos objeto (lixo da compilação)
+*.o
+*.obj
